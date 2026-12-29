@@ -1,0 +1,14 @@
+{
+  "name": "shadowstrike",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Singleplayer 3D FPS against AI bots (Three.js)",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "test": "node tools/smoke-client.mjs && node tools/test-bots.mjs && node tools/test-climb.mjs && node tools/test-combat.mjs && node tools/test-deathmatch.mjs && node tools/test-grapple.mjs && node tools/test-grenades.mjs && node tools/test-gungame.mjs && node tools/test-loadout.mjs && node tools/test-manager.mjs && node tools/test-movement.mjs && node tools/test-ramps.mjs && node tools/test-sandbox.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
